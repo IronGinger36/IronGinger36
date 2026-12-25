@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm IronGinger36 🔥
 
-<!--
-**IronGinger36/IronGinger36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer. There is always a bug.
 
-Here are some ideas to get you started:
+> Hey. Platform engineer, Go & PostgreSQL enjoyer. Enjoys tabletop RPGs and electronics. Speaks Lithuanian & Serbian. Enjoys writing Scala. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** R, C, Haskell, JavaScript & React, Kotlin & Android
+
+### On my radar
+
+- distributed systems
+- CLI design
+- Linux
+
+### What I'm up to
+
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning C++ and SQL
+
+_Feel free to reach out if something here resonates._
